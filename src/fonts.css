@@ -1,0 +1,36 @@
+@font-face {
+  font-family: "Archivo Variable";
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  src: url("./fonts/archivo-variable-1.woff2") format("woff2-variations");
+  unicode-range: u+d,u+20,u+a0,u+100-130,u+132-151,u+154-17f,u+18f,u+192,u+19d,u+1a0-1a1,u+1af-1b0,u+1c4-1dc,u+1e6-1e7,u+1ea-1eb,u+1fa-21b,u+22a-22d,u+230-233,u+237,u+259,u+272,u+2b9-2ba,u+2bc,u+2c7,u+2c9,u+2dd,u+300-301,u+303-304,u+308-309,u+323,u+1e24-1e25,u+1e62-1e63,u+1e6c-1e6d,u+1e80-1e85,u+1e9e,u+1ef2-1ef9,u+2020,u+20a1,u+20a3-20a4,u+20a6-20a7,u+20a9,u+20ab,u+20ad,u+20b1-20b2,u+20b5,u+20b9-20ba,u+20bc-20bd,u+2113;
+}
+@font-face {
+  font-family: "Archivo Variable";
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  src: url("./fonts/archivo-variable-2.woff2") format("woff2-variations");
+  unicode-range: u+d,u+20,u+a0,u+102-103,u+110-111,u+128-129,u+168-169,u+1a0-1a1,u+1af-1b0,u+300-301,u+303-304,u+308-309,u+323,u+1ea0-1ef9,u+20ab;
+}
+@font-face {
+  font-family: "Archivo Variable";
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  src: url("./fonts/archivo-variable-3.woff2") format("woff2-variations");
+  unicode-range: u+d,u+20-7e,u+a0-ff,u+131,u+152-153,u+2bc,u+2c6,u+2da,u+2dc,u+300-301,u+303-304,u+308-309,u+323,u+2009,u+2013-2014,u+2018-201a,u+201c-201e,u+2022,u+2026,u+2032-2033,u+2039-203a,u+2044,u+20ac,u+2122,u+2191,u+2193,u+2212,u+2215,u+feff;
+}
+@font-face {
+  font-family: "Archivo Variable";
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  src: url("./fonts/archivo-variable-4.woff2") format("woff2-variations");
+  unicode-range: u+2d8-2d9,u+2db,u+302,u+306-307,u+30a-30c,u+30f,u+311-313,u+31b,u+324,u+326-328,u+32e,u+331,u+335-338,u+394,u+3a9,u+3bc,u+3c0,u+2010-2011,u+2015,u+2017,u+2021,u+2030,u+203e,u+2052,u+2070,u+2074-2079,u+207f-2089,u+2099,u+2105,u+2116-2117,u+2126,u+212e,u+2190,u+2192,u+2194-2195,u+21a8,u+2202,u+2205-2206,u+220f,u+2211,u+2219-221a,u+221e-221f,u+2229,u+222b,u+2248,u+2260-2261,u+2264-2265,u+2302,u+2310,u+2320-2321,u+25ca,u+27e8-27e9,u+e0ff,u+effd,u+f000,u+fb01-fb02;
+}
